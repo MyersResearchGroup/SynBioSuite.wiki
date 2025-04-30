@@ -1,0 +1,21 @@
+# Folder Structure
+_Placeholder for folder structure_
+
+***
+
+# Using Folder Imported from iBioSim
+## Designs
+## Models
+## Archives
+## Analyses
+# Using SynBioSuite with Custom Folder / Importing other than from iBioSim
+## Plasmids
+## Assembly Plans
+## Experimental Data Connector (XDC) Files
+### Experiments
+Create new file to open XDC tool.
+### Experimental Metadata
+_Placeholder for supported Metadata templates_
+### Experimental Results
+_Placeholder for supported Plate Reader Output_
+### Using XDC
