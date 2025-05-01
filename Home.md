@@ -10,7 +10,7 @@ Parts 2-7 Coming Soon
 
 ## For Developers
 3. [Onboarding Tutorials]()
-4. [Contributing to SynBioSuite]()
+4. [Contributing to SynBioSuite](https://github.com/MyersResearchGroup/SynBioSuite/wiki/Contributing-to-SynBioSuite)
 5. [SynBiosuite Module and Repository Architecture]()
 6. [Publishing SynBioSuite]()
 7. [Main Functions]()
