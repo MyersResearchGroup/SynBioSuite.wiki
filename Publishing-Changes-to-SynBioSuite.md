@@ -38,6 +38,6 @@ Make the necessary changes and open a new PR, following the same process above.
 
 ## 3. Once Merged
 
-* Add or update relevant documentation on the [[SynBioSuite Wiki](https://github.com/your-repo/wiki)](https://github.com/your-repo/wiki) if needed.
+* Add or update relevant documentation on the SynBioSuite Wiki if needed.
 * Close any related open issues (bug reports, feature requests, etc.).
 * **Genetic Logic Lab members:** Update the project board if applicable.
