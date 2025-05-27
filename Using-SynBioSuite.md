@@ -11,6 +11,7 @@ _Placeholder for folder structure_
 # Using SynBioSuite with Custom Folder / Importing other than from iBioSim
 ## Plasmids
 ## Assembly Plans
+## Builds
 ## Experimental Data Connector (XDC) Files
 ### Experiments
 Create new file to open XDC tool.

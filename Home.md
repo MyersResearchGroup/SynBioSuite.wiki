@@ -1,6 +1,6 @@
 # Welcome to the SynBioSuite wiki!
 
-SynBioSuite is an open-source, cloud-based suite of tools that automates genetic circuit design, simulation, and data management in synthetic biology. It integrates tools like SBOLCanvas, iBioSim, SynBioHub, and FlapJack to streamline workflows, reduce manual steps, and minimize errors in the design-build-test-learn cycle.
+SynBioSuite is an open-source, cloud-based suite of tools that automates genetic circuit design, simulation, and data management in synthetic biology. It integrates tools like SBOLCanvas, iBioSim, SynBioHub, FlapJack, and numerous python packages to streamline workflows, reduce manual steps, and minimize errors in the design-build-test-learn cycle.
 
 Part 3 Coming Soon
 

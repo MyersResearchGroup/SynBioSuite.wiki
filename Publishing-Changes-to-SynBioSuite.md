@@ -2,7 +2,7 @@
 
 ## 1. Submit a Pull Request
 
-Compare your branch (or fork) with the `master` branch and create a Pull Request (PR) with a clear and descriptive title and summary. Submitting a PR will trigger a GitHub Action that attempts to build a **staging site** for testing.
+Compare your branch (Genetic Logic Lab affiliates) or fork (community members) with the `master` branch and create a Pull Request (PR) with a clear and descriptive title and summary. Submitting a PR will trigger a GitHub Action that attempts to build a **staging site** for testing.
 
 ### Troubleshooting Staging Site Issues
 
