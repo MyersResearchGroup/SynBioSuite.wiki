@@ -1,8 +1,4 @@
 # Folder Structure
-
-***
-
-# Using Folder Imported from iBioSim
 ## Designs
 _Synthetic Biology Open Language(SBOL) files_
 ## Models
