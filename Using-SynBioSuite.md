@@ -9,7 +9,9 @@ _Includes all key components of a computational modeling project in Open Modelin
 _Past simulations and their results are stored here_
 # Using SynBioSuite with Custom Folder / Importing other than from iBioSim
 ## Plasmids
+_Small pieces of DNA_
 ## Assembly Plans
+_Takes plasmids to create SBOL files_
 ## Builds
 _Utilizes assembly plans_
 ## Experimental Data Connector (XDC) Files
