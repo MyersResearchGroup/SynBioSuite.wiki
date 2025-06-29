@@ -11,6 +11,7 @@ _Past simulations and their results are stored here_
 ## Plasmids
 ## Assembly Plans
 ## Builds
+_Utilizes assembly plans_
 ## Experimental Data Connector (XDC) Files
 ### Experiments
 _Create new file to open XDC tool_
