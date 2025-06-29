@@ -5,6 +5,7 @@ _Placeholder for folder structure_
 
 # Using Folder Imported from iBioSim
 ## Designs
+_Synthetic Biology Open Language(SBOL) files_
 ## Models
 ## Archives
 ## Analyses
