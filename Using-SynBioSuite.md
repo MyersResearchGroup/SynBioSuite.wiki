@@ -13,7 +13,7 @@ _Past simulations and their results are stored here_
 ## Builds
 ## Experimental Data Connector (XDC) Files
 ### Experiments
-Create new file to open XDC tool.
+_Create new file to open XDC tool_
 ### Experimental Metadata
 _Placeholder for supported Metadata templates_
 ### Experimental Results
