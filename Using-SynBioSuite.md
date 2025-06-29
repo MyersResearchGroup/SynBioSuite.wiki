@@ -1,5 +1,4 @@
 # Folder Structure
-_Placeholder for folder structure_
 
 ***
 
