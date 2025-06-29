@@ -2,8 +2,11 @@
 ## Designs
 _Synthetic Biology Open Language(SBOL) files_
 ## Models
+_Systems Biology Markup Language(SBML) files_
 ## Archives
+_Includes all key components of a computational modeling project in Open Modeling Exchange Format_
 ## Analyses
+_Past simulations and their results are stored here_
 # Using SynBioSuite with Custom Folder / Importing other than from iBioSim
 ## Plasmids
 ## Assembly Plans
