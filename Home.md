@@ -7,6 +7,7 @@ Part 3 Coming Soon
 ## Installation & Use
 1. [Basic Installation and Cloning from Github](https://github.com/MyersResearchGroup/SynBioSuite?tab=readme-ov-file#run-locally)
 2. [General usage of SynBioSuite](https://github.com/MyersResearchGroup/SynBioSuite/wiki/Using-SynBioSuite)
+2. [Tutorial for SynBioSuite](https://github.com/MyersResearchGroup/SynBioSuite/wiki/SynBioSuite-Tutorial)
 
 ## For Developers
 3. [Onboarding Tutorials]() -- Coming Soon
