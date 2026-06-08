@@ -7,10 +7,10 @@ Part 3 Coming Soon
 ## Installation & Use
 1. [Basic Installation and Cloning from Github](https://github.com/MyersResearchGroup/SynBioSuite?tab=readme-ov-file#run-locally)
 2. [General usage of SynBioSuite](https://github.com/MyersResearchGroup/SynBioSuite/wiki/Using-SynBioSuite)
-2. [Tutorial for SynBioSuite](https://github.com/MyersResearchGroup/SynBioSuite/wiki/SynBioSuite-Tutorial)
+3. [Tutorial for SynBioSuite](https://github.com/MyersResearchGroup/SynBioSuite/wiki/SynBioSuite-Tutorial)
 
 ## For Developers
-3. [Onboarding Tutorials]() -- Coming Soon
-4. [Contributing to SynBioSuite](https://github.com/MyersResearchGroup/SynBioSuite/wiki/Contributing-to-SynBioSuite)
-5. [SynBiosuite Module and Repository Architecture](https://github.com/MyersResearchGroup/SynBioSuite/wiki/SynBioSuite-Architecture)
-6. [Publishing SynBioSuite](https://github.com/MyersResearchGroup/SynBioSuite/wiki/Publishing-Changes-to-SynBioSuite)
+1. [Onboarding Tutorials]() -- Coming Soon
+2. [Contributing to SynBioSuite](https://github.com/MyersResearchGroup/SynBioSuite/wiki/Contributing-to-SynBioSuite)
+3. [SynBiosuite Module and Repository Architecture](https://github.com/MyersResearchGroup/SynBioSuite/wiki/SynBioSuite-Architecture)
+4. [Publishing SynBioSuite](https://github.com/MyersResearchGroup/SynBioSuite/wiki/Publishing-Changes-to-SynBioSuite)
