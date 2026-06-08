@@ -35,12 +35,9 @@ Set up the foundation before starting work.
  - double click the saved plasmid, you should see the SBOL Visual Glyphs -> click some Engineered Region to explore, use the right and left arrow to go back or forward. 
 - 5. Click the drop down right of “Save to Working Dir”, click “Upload to SynBioHub”, Use Existing Collection, -> Root Collection -> Select your “Build” Collection -> Submit.
 - 6. Go to SBH, and open the “build” collection, go to Members -> filter by “sbol2:ComponentDefinition”-> explore; filter by “engineered plasmid” -> open it, should be circular. 
-- 6. Repeat these steps for the other 3 plasmids. 
+- 7. Repeat these steps for the other 3 plasmids. 
 
 ## Step 3: Review (Optional)
-
-
-
 - Compare results against the original design
 - Why this is different from the original design
   - What worked well?
