@@ -103,7 +103,7 @@ On the `signal` sheet, enter:
 - `Signal Name`: `OD600`
 - `Signal ID`: `od600`
 - `Signal Description`: `Optical density at 600 nm`
-- `Signal Color`: `#4D4D4D`
+- `Signal Color`: `black`
 
 `Signal Color` is a display feature. Use a six-digit hex color with a leading hash sign.
 
