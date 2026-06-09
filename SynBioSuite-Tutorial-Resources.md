@@ -2,7 +2,7 @@
 
 ***
 
-# Connecting Excel to SynBioHub
+# Connecting Excel to SynBioHub through SynBioSuite
 
 1. Go to https://synbiosuite.org. 
 1. Click on Use my local file system through Chrome
