@@ -198,11 +198,11 @@ Then click the **+** button to add it.
 
 Go to the **Text** tab and add the appropriate description for each plasmid.
 
-### Plasmid plJAI_477: Tac/SarJ → jr7 and jr11 Module
+### Plasmid plJAI_477: Tac → jr7 and jr11 Module
 
 This plasmid carries a kanamycin-resistance backbone and includes `attR2/attL2` recombination sites for integration or cassette exchange. It expresses the recombinases `jr7` and `jr11` from inducible promoter regions, allowing controlled activation of downstream recombination-based genetic logic.
 
-### Plasmid plJAI_478: Bad/SarJ → jr11 and yfp Module
+### Plasmid plJAI_478: Bad → jr11 and yfp Module
 
 This ampicillin-resistance plasmid contains an `attL7/attR7`-flanked design and expresses `jr11` under an arabinose-responsive `PBad`-associated regulatory region. It also includes `yfp`, which likely serves as a fluorescent reporter for monitoring successful promoter activation or recombination output.
 
