@@ -152,17 +152,11 @@ If those checks pass, the Resources workbook is ready for the next person to rev
 
 ![resourcesdan1](https://github.com/MyersResearchGroup/SynBioSuite/blob/master/tutorial/resources_dan_1.png)
 
-4. Create a new Folder in your IWBDA folder or another folder of your choice. We will call this folder, Demo2026.
+4. Create a new Folder in your IWBDA folder or another folder of your choice. We will call this folder, IWBDADemo2026.
 
 ![resourcesdan2](https://github.com/MyersResearchGroup/SynBioSuite/blob/master/tutorial/resources_dan_2.png)
 
-5. Click on Add new SynBioHub Reference. 
-1. Enter `dev2.synbiohub.org` for the Registry Url, `api.synbiohub.org` for the Registry API.
-1. Also, click on Modify Registry Prefix and edit the Registry Prefix to be `synbiohub.org`. Ignore the warning for today.
-
-![resourcesdan3](https://github.com/MyersResearchGroup/SynBioSuite/blob/master/tutorial/resources_dan_3.png)
-
-8. Click on `dev2.synbiohub.org` and click on Login in the embedded window.
+8. Click on `synbiohub.org` and click on Login in the embedded window.
 
 ![resourcesdan4](https://github.com/MyersResearchGroup/SynBioSuite/blob/master/tutorial/resources_dan_4.png)
 
