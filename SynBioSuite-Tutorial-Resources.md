@@ -96,17 +96,6 @@ On the `other` sheet, enter:
 
 Use `other` only when the DNA part does not fit promoter, RBS, CDS, or terminator. The `Role` field explains what kind of part it is.
 
-### Signal
-
-On the `signal` sheet, enter:
-
-- `Signal Name`: `OD600`
-- `Signal ID`: `od600`
-- `Signal Description`: `Optical density at 600 nm`
-- `Signal Color`: `black`
-
-`Signal Color` is a display feature. Use a six-digit hex color with a leading hash sign.
-
 ## 6. Experimental Resources
 
 On the `chassis` sheet, enter:
