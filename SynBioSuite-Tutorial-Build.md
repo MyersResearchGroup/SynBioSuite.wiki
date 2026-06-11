@@ -198,7 +198,7 @@ Then click the **+** button to add it.
 
 Go to the **Text** tab and add the appropriate description for each plasmid.
 
-### Plasmid plJAI_477: Tac/SarJ → jr7 and ir11 Module
+### Plasmid plJAI_477: Tac/SarJ → jr7 and jr11 Module
 
 This plasmid carries a kanamycin-resistance backbone and includes `attR2/attL2` recombination sites for integration or cassette exchange. It expresses the recombinases `jr7` and `jr11` from inducible promoter regions, allowing controlled activation of downstream recombination-based genetic logic.
 
