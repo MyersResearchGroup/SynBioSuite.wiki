@@ -13,7 +13,7 @@ By the end of this session, each plasmid should have:
 - A written plasmid description
 - A citation to the source paper
 - A saved local SBOL file
-- An uploaded entry in the `sc2_plasmids_collection` SynBioHub collection
+- An uploaded entry in the `MD5_plasmids` collection SynBioHub collection
 - A circular VisBOL/SBOL Visual representation
 
 ---
@@ -172,7 +172,7 @@ Then click the **+** button to add it.
    Submit
    ```
 
-7. Select the `resources_collection` curated in the previous session.
+7. Select the `resources collection` curated in the previous session.
 
 8. Click:
 
@@ -255,8 +255,8 @@ Create New Collection
 Use the following collection information:
 
 ```text
-ID: sc2_plasmids_collection
-Name: sc2_plasmids_collection
+ID: MD5_plasmids
+Name: MD5_plasmids
 Description: Subcircuit sc2 is an engineered E. coli strain designed to process two chemical inputs, IPTG and arabinose (Ara), through a genetic logic circuit. The circuit combines these upstream input signals to regulate communication outputs, producing DAPG and OC6 as downstream signaling molecules.
 Citation: 10.1038/s41589-024-01730-1 (39317847)
 ```
@@ -347,6 +347,6 @@ Before finishing the session, confirm that all four plasmids have been completed
 - [ ] SeqImprove annotations were generated using the curated resource collection.
 - [ ] Each plasmid has a written description in the Text tab.
 - [ ] Each plasmid was saved to the working directory.
-- [ ] Each plasmid was uploaded to `sc2_plasmids_collection`.
+- [ ] Each plasmid was uploaded to `MD5_plasmids' collection.
 - [ ] Each uploaded plasmid was checked in SynBioHub.
 - [ ] Each plasmid has a circular SBOL Visual/VisBOL representation.
