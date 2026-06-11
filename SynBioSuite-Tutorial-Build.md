@@ -24,7 +24,7 @@ Set up the required files and background information before starting the annotat
 
 - Download the PDF for the sc2 circuit design.
 - Read the paper carefully to understand the circuit architecture, plasmid roles, and biological functions.
-- Download the four `*.fasta` plasmid sequence files from the provided link.
+- Download the four `*.fasta` plasmid sequence files from the provided [link](https://github.com/MyersResearchGroup/SynBioSuite/tree/master/tutorial).
 - Confirm that each FASTA file contains one complete plasmid sequence.
 - Keep the FASTA filenames unchanged, because they will be used as the plasmid **DisplayId** and **Name** in SeqImprove.
 
