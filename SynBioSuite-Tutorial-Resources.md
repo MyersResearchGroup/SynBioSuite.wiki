@@ -139,7 +139,7 @@ If those checks pass, the Resources workbook is ready for the next person to rev
 ## Downloads
 
 - [Download the DNA parts and sequences (Word)](https://github.com/MyersResearchGroup/SynBioSuite/raw/refs/heads/master/tutorial/DNA_Parts_with_sequences.docx) — open this file and copy the part names and sequences from it into the matching cells in Excel.
-- [Download the completed Resources workbook (Excel)](PLACEHOLDER_EXCEL_URL) — use this as a fallback if you cannot finish in time, get lost, or want to check your work against a correct version.
+- [Download the completed Resources workbook (Excel)](https://github.com/MyersResearchGroup/SynBioSuite/raw/refs/heads/Subcircuit-sc2-DNA-Parts/tutorial/Subcircuit%20sc2%20DNA%20Parts.xlsm) — use this as a fallback if you cannot finish in time, get lost, or want to check your work against a correct version.
 
 
 ***
