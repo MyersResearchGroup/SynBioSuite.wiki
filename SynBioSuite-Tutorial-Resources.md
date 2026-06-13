@@ -156,7 +156,7 @@ If those checks pass, the Resources workbook is ready for the next person to rev
 
 ![resourcesdan2](https://github.com/MyersResearchGroup/SynBioSuite/blob/master/tutorial/resources_dan_2.png)
 
-5. Click on `synbiohub.org` and click on `Sign in` in the embedded window.
+5. Click on `synbiohub.org` and click on `Login` in the embedded window.
 
 ![resourcesdan4](https://github.com/MyersResearchGroup/SynBioSuite/blob/master/tutorial/resources_dan_4.png)
 
