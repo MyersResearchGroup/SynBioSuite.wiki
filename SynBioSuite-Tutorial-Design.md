@@ -1,8 +1,8 @@
 # SBOLCanvas Tutorial: Modelling and Simulating the sc2 Subcircuit
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image62.png" alt="SynBioSuite banner" width="660"><br>
-  <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image42.png" alt="SBOLCanvas banner" width="660">
+  <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image61.png" alt="SynBioSuite banner" width="660"><br>
+  <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image41.png" alt="SBOLCanvas banner" width="660">
 </p>
 
 <p align="center"><em>Tutorial author: Hatem Abdelrahman<br>BME PhD Student, University of Colorado Boulder<br>IWBDA 2026</em></p>
@@ -21,7 +21,7 @@
    - [4.2 Analysis of circuit behavior using model simulation](#42-analysis-of-circuit-behavior-using-model-simulation)
 5. [Uploading sc2 circuit design to SynBioHub](#5--uploading-sc2-circuit-design-to-synbiohub)
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image64.png" alt="sc2 subcircuit overview" width="810"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image63.png" alt="sc2 subcircuit overview" width="810"></p>
 
 ---
 
@@ -37,23 +37,21 @@ This circuit, also called sc2 subcircuit, is part of a larger multicellular gene
 
 ### Sc2 subcircuit wiring diagram
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image50.png" alt="sc2 subcircuit wiring diagram" width="816"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image49.png" alt="sc2 subcircuit wiring diagram" width="816"></p>
 
 | NOT Gate | NOR gate |
 |:--------:|:--------:|
-| <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image21.png" alt="NOT gate" width="314"> | <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image74.png" alt="NOR gate" width="293"> |
+| <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image21.png" alt="NOT gate" width="314"> | <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image73.png" alt="NOR gate" width="293"> |
 
 ### Steady-state behavior of sc2 subcircuit
 
-<table align="center"><tr>
-<td><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image56.png" alt="Communication from E. coli sc2 to receiver cells" width="456"></td>
-<td><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image14.png" alt="Inputs and DAPG/OC6 outputs truth table" width="472"></td>
-</tr></table>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image53.png" alt="sc2 truth table" width="449"></p>
 
-<table align="center"><tr>
-<td><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image72.png" alt="Fluorescent reporter output" width="382"></td>
-<td><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image54.png" alt="Inputs and YFP reporter truth table" width="449"></td>
-</tr></table>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image71.png" alt="Steady-state behavior plot" width="382"></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image55.png" alt="Steady-state behavior plot" width="456"></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image14.png" alt="Steady-state behavior plot" width="472"></p>
 
 ### Genetic implementation of the sc2 subcircuit
 
@@ -87,15 +85,15 @@ Let's get started!
 
 1. Go to https://synbiosuite.org/ and click on "Use my local file system through Chrome".
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image67.png" alt="SynBioSuite landing page - Use my local file system through Chrome" width="800"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image66.png" alt="SynBioSuite landing page - Use my local file system through Chrome" width="800"></p>
 
 2. Go to the "Design" tab on the side toolbar and click "Open Folder"
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image70.png" alt="Design tab - Open Folder" width="1254"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image69.png" alt="Design tab - Open Folder" width="1254"></p>
 
 And select the folder you created earlier: "sc2"
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image58.png" alt="Selecting the sc2 folder" width="987"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image57.png" alt="Selecting the sc2 folder" width="987"></p>
 
 3. Once you open the "sc2" folder, click on "New Design" to open SBOLCanvas from SynBioSuite (name the new design: sc2).
 
@@ -107,7 +105,7 @@ Your screen should now look like this:
 
 Let's take a moment to familiarize ourselves with the SBOLCanvas UI. https://sbolcanvas.org/tutorial
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image52.png" alt="SBOLCanvas UI overview" width="1003"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image51.png" alt="SBOLCanvas UI overview" width="1003"></p>
 
 ---
 
@@ -119,20 +117,20 @@ To model the sc2 genetic circuit on SBOLCanvas, we will use the glyphs on the le
 
 First, we will build 6 transcriptional units (TUs).  To compose a TU, we need to click on each of the following glyphs consecutively:
 
-1. a DNA backbone: <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image43.png" alt="DNA backbone glyph" width="77" style="vertical-align:middle">
-2. a promoter: <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image20.png" alt="Promoter glyph" width="60" style="vertical-align:middle">
-3. a ribonuclease site (RS) (also called ribozyme insulator): <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image59.png" alt="Ribonuclease site (ribozyme insulator) glyph" width="54" style="vertical-align:middle">
-4. a ribosome binding site (RBS) <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image9.png" alt="Ribosome binding site (RBS) glyph" width="68" style="vertical-align:middle">
-5. a coding sequence (CDS): <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image33.png" alt="Coding sequence (CDS) glyph" width="80" style="vertical-align:middle">
-6. a terminator: <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image24.png" alt="Terminator glyph" width="64" style="vertical-align:middle">
+1. a DNA backbone: <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image42.png" alt="DNA backbone glyph" width="77">
+2. a promoter: <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image20.png" alt="Promoter glyph" width="60">
+3. a ribonuclease site (RS) (also called ribozyme insulator): <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image58.png" alt="Ribonuclease site (ribozyme insulator) glyph" width="54">
+4. a ribosome binding site (RBS) <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image9.png" alt="Ribosome binding site (RBS) glyph" width="68">
+5. a coding sequence (CDS): <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image32.png" alt="Coding sequence (CDS) glyph" width="80">
+6. a terminator: <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image24.png" alt="Terminator glyph" width="64">
 
 Repeat the TU creation process for the first five transcriptional units. Each one should look like this:
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image38.png" alt="A single transcriptional unit" width="800"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image37.png" alt="A single transcriptional unit" width="800"></p>
 
 The last (sixth) TU is polycistronic so we need to modify the TU creation process so that we have three RBS-CDS pairs instead of one RBS-CDS pair. This TU should look like this:
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image60.png" alt="Building the polycistronic transcriptional unit" width="800"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image59.png" alt="Building the polycistronic transcriptional unit" width="800"></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image7.png" alt="Building the polycistronic transcriptional unit" width="800"></p>
 
@@ -140,9 +138,9 @@ The last (sixth) TU is polycistronic so we need to modify the TU creation proces
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image13.png" alt="Building the polycistronic transcriptional unit" width="800"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image66.png" alt="Building the polycistronic transcriptional unit" width="800"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image65.png" alt="Building the polycistronic transcriptional unit" width="800"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image53.png" alt="Building the polycistronic transcriptional unit" width="800"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image52.png" alt="Building the polycistronic transcriptional unit" width="800"></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image12.png" alt="Polycistronic transcriptional unit with three RBS-CDS pairs" width="800"></p>
 
@@ -155,7 +153,7 @@ The last (sixth) TU is polycistronic so we need to modify the TU creation proces
 So far we have built 6 transcriptional units and your Canvas should now look similar to this:
 To avoid any confusion, please make sure to follow the same order of the TUs from top to bottom as shown in the genetic implementation diagram of the sc2 subcircuit in the introduction section:
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image57.png" alt="Canvas with all six transcriptional units" width="660"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image56.png" alt="Canvas with all six transcriptional units" width="660"></p>
 
 ### 3.2 Creating protein production, degradation reactions, and regulatory interactions (repression and induction) between promoters and repressors
 
@@ -165,21 +163,21 @@ So far, we have built 6 transcriptional units. Now, we need to represent the pro
 
 **1.1-** a macromolecule species to represent the encoded protein (transcriptional repressors, fluorescent protein, and output enzymes). In case the same protein is encoded by multiple CDSs, we should create ONLY ONE macromolecule species to represent that protein. For example, jr11 repressor is encoded by two CDSs so we create only one protein (macromolecular species) to represent it.
 
-<img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image47.png" alt="Macromolecule (protein) species glyph" width="91" style="vertical-align:middle">
+<img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image46.png" alt="Macromolecule (protein) species glyph" width="91">
 
 In order to connect a CDS to its encoded protein (macromolecular species), we need to create a genetic production reaction as shown in step 2.
 
 **1.2-** a genetic production reaction to represent the transcription/translation process from that CDS.
 
-<img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image35.png" alt="Genetic production reaction glyph" width="80" style="vertical-align:middle">
+<img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image34.png" alt="Genetic production reaction glyph" width="80">
 
 To do this, you need to co-select CDS and its corresponding protein species from above. Once both are selected, click on the Process glyph "solid arrow" which from the molecular interactions section of the glyph menu to add it to the circuit diagram. The Process glyph has the genetic production as the default interaction type.  You can confirm this interaction, by dragging around the CDS or protein species where the arrow should follow along. Please note, you should select the CDS first then the protein before clicking on Process interaction glyph otherwise you will run into an error.
 
 **1.3-** a protein degradation reaction for each macromolecule species/protein. To do this, you just need to click on the protein species to select it and then click on the degradation arrow from the left side panel (in the molecular interactions of the glyph menu).
 
-<img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image48.png" alt="Protein degradation reaction glyph" width="118" style="vertical-align:middle">
+<img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image47.png" alt="Protein degradation reaction glyph" width="118">
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image39.png" alt="Creating production and degradation reactions" width="800"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image38.png" alt="Creating production and degradation reactions" width="800"></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image29.png" alt="Creating production and degradation reactions" width="800"></p>
 
@@ -197,11 +195,11 @@ The next step is to link these proteins (transcriptional repressors) to their co
 
 After importing parts from SynBioHub, we will use the "Design Menu" of each part to color code the CDS and protein species of each repressor and its cognate promoter to guide us when connecting them together using the repression/inhibition interaction glyph. For example, jr11 CDS produces j11_protein which represses the PJR11 promoter so we give them the same color (blue). In the "Design Menu", for the CDS/proteins we need to change the color in "Fill" while for promoters we change the color in "Stroke".
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image51.png" alt="Color coding components in the Design Menu" width="660"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image50.png" alt="Color coding components in the Design Menu" width="660"></p>
 
 So far, we have created 6 TUs and their encoded protein species. We also created the production and degradation reactions of each protein. We also imported genetic parts from SynBioHub and color coded the CDS/protein species of each repressor and their cognate promoters to guide us while connecting them. Now, we are ready to create regulatory interactions between each repressor and its cognate promoter. Your screen should now look like this:
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image44.png" alt="Color coded circuit ready for regulatory interactions" width="653"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image43.png" alt="Color coded circuit ready for regulatory interactions" width="653"></p>
 
 2. For each promoter we need to create the repression/induction reactions as follows:
 
@@ -213,39 +211,39 @@ For the two input inducible promoters (pTac and pBAD), we will create stimulatio
 
 To represent induction, we need to select each complex and its cognate promoter simultaneously and click on the stimulation reaction glyph. You should select the complex first before selecting the cognate promoter before clicking on the Stimulation interaction glyph (otherwise you will run into an error).
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image75.png" alt="Creating a stimulation interaction for induction" width="896"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image74.png" alt="Creating a stimulation interaction for induction" width="896"></p>
 
 After adding the repression and induction interactions, now we have completely modelled  the sc2 subcircuit on SBOLCanvas and it should look like the screenshot below. The next step is to simulate this model on SynBioSuite to analyze its logical behavior. But before we do the simulation, we need to add "Events" to represent the addition and withdrawal of inducer molecules (IPTG and Ara) at different time points. Event creation is covered in section 3.4 of this tutorial.
 
 This is the complete circuit diagram of the sc2 subcircuit
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image77.png" alt="Complete circuit diagram of the sc2 subcircuit" width="688"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image76.png" alt="Complete circuit diagram of the sc2 subcircuit" width="688"></p>
 
 ### 3.3 Importing components (genetic parts) from SynBioHub to SBOLCanvas
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image45.png" alt="Importing components from SynBioHub" width="570"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image44.png" alt="Importing components from SynBioHub" width="570"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image61.png" alt="SynBioHub part import step" width="800"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image60.png" alt="SynBioHub part import step" width="800"></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image17.png" alt="SynBioHub part import step" width="800"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image41.png" alt="SynBioHub part import step" width="800"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image40.png" alt="SynBioHub part import step" width="800"></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image31.png" alt="SynBioHub part import step" width="800"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image69.png" alt="Imported part placed on the canvas" width="800"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image68.png" alt="Imported part placed on the canvas" width="800"></p>
 
 ### 3.4 Creating events for the addition/withdrawal of input inducer molecules to simulate circuit behavior
 
 Before we can simulate circuit behavior on SynBioSuite (using the iBioSim backend), we need first to represent the addition/withdrawal of inducer molecules (circuit inputs) over time. An event is used to assign specific values to target molecules after a specific delay time. For example, we can create an event to represent IPTG induction by setting IPTG concentration to 50 mM after a delay time of 4000 ms. We can also create another event to withdraw/washout IPTG by setting its concentration to 0 after a delay time of 8000 ms. We can set these event parameters using the Model Menu of the event as shown below.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image40.png" alt="Setting event parameters in the Model Menu" width="945"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image39.png" alt="Setting event parameters in the Model Menu" width="945"></p>
 
 To find out what events should be created, we need to take a look at the truth table and take note of all the possible combinations of inputs (IPTG and Ara).
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image54.png" alt="Inputs and YFP reporter truth table" width="450"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image53.png" alt="sc2 truth table" width="450"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image14.png" alt="Inputs and DAPG/OC6 outputs truth table" width="472"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image14.png" alt="Input combinations" width="472"></p>
 
 From the above truth table we can see that there are four possible input combinations:
 
@@ -260,7 +258,7 @@ Let's explain how to represent the above input combinations using events:
 
 2. IPTG high, Ara low: We need to create only one event to set IPTG to high concentration (50 mM) after a delay time of 4000 ms (IPTG induction). No event is needed for Ara because it already exists in low initial concentration.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image76.png" alt="Event for IPTG induction" width="322"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image75.png" alt="Event for IPTG induction" width="322"></p>
 
 3. IPTG low, Ara high: We need to create two events to represent the withdrawal/washout of IPTG as well as the addition of Ara (Arabinose induction). For IPTG washout, we need to set IPTG concentration to 0 after a delay time of 8000 ms. For Ara induction, we need to set Ara concentration to 50 mM after a delay time of 8000 ms.
 
@@ -268,17 +266,15 @@ Let's explain how to represent the above input combinations using events:
 
 4. IPTG high, Ara high: We need to create only one event to represent IPTG induction by setting IPTG concentration to 50 mM after a delay time of 12000 ms. Please note that we do not have to create an Ara induction event because Ara is already high starting from the previous induction event  at 8000 ms.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image68.png" alt="Event for IPTG induction at high Ara" width="312"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image67.png" alt="Event for IPTG induction at high Ara" width="312"></p>
 
 We are interested in measuring the time evolution of circuit response to not only the levels of the input inducers (high vs low) but also the transitions between different inducer levels (e.g. high to low vs low to high). It is important to verify circuit logic when both IPTG/Ara simultaneously transition from high to low states at the end of the simulation. For that, we need to create two additional events to represent the withdrawal/washout of both IPTG and Ara. To do so, we need to create two events to set IPTG and Ara to 0 after a time delay of 16000 ms.
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image63.png" alt="Events for simultaneous IPTG and Ara washout" width="660"></p>
-
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image32.png" alt="Simulation timeline of induction and washout events" width="862"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image62.png" alt="Events for simultaneous IPTG and Ara washout" width="660"></p>
 
 Now, we have completed sc2 subcircuit modelling on SBOLCanvas with all the events necessary for running circuit simulation on SynBioSuite. Your circuit model should now look like this:
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image36.png" alt="Completed sc2 model with all events" width="810"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image35.png" alt="Completed sc2 model with all events" width="810"></p>
 
 ---
 
@@ -286,7 +282,7 @@ Now, we have completed sc2 subcircuit modelling on SBOLCanvas with all the event
 
 ### 4.1 Running ODE simulations of sc2 subcircuit design
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image37.png" alt="Model Analysis setup in SynBioSuite" width="908"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image36.png" alt="Model Analysis setup in SynBioSuite" width="908"></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image27.png" alt="Model Analysis setup in SynBioSuite" width="705"></p>
 
@@ -294,11 +290,11 @@ Now, we have completed sc2 subcircuit modelling on SBOLCanvas with all the event
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image16.png" alt="Model Analysis simulation parameters" width="800"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image46.png" alt="Running the ODE simulation" width="800"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image45.png" alt="Running the ODE simulation" width="800"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image34.png" alt="Running the ODE simulation" width="800"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image33.png" alt="Running the ODE simulation" width="800"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image55.png" alt="Simulation in progress" width="822"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image54.png" alt="Simulation in progress" width="822"></p>
 
 ### 4.2 Analysis of circuit behavior using model simulation
 
@@ -306,7 +302,7 @@ Now, we have completed sc2 subcircuit modelling on SBOLCanvas with all the event
 
 By comparing model prediction to experimental data, we can see yfp reporter is only produced in the presence of IPTG and absence of Ara (High IPTG, Low Ara) (4000 ms to 8000 ms).
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image49.png" alt="Simulation output: phlA and luxI proteins" width="850"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image48.png" alt="Simulation output: phlA and luxI proteins" width="850"></p>
 
 By comparing model prediction to experimental data, we can see phlA_protein (and hence its output DAPG) is only produced in two input combinations: (Low IPTG, Low Ara) (first 4000 ms) and (Low IPTG, High Ara) (8000 ms to 12,000 ms). Similarly, luxI_protein (and hence its output OC6) is only produced in one input combination: High IPTG, Low Ara ( 4000 ms to 8000 ms).
 
@@ -316,9 +312,9 @@ By comparing model prediction to experimental data, we can see phlA_protein (and
 
 ## 5- Uploading sc2 circuit design to SynBioHub
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image73.png" alt="Uploading the design to SynBioHub" width="928"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image72.png" alt="Uploading the design to SynBioHub" width="928"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image65.png" alt="Uploading the design to SynBioHub" width="890"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image64.png" alt="Uploading the design to SynBioHub" width="890"></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image3.png" alt="Uploading the design to SynBioHub" width="800"></p>
 
@@ -326,4 +322,4 @@ By comparing model prediction to experimental data, we can see phlA_protein (and
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image18.png" alt="Design uploaded to SynBioHub" width="800"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image71.png" alt="Design uploaded to SynBioHub" width="779"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image70.png" alt="Design uploaded to SynBioHub" width="779"></p>
