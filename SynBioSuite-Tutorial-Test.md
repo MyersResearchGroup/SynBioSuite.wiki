@@ -50,6 +50,7 @@ You will also need:
   - Strains ([Filled version](https://github.com/MyersResearchGroup/SynBioSuite/blob/test_tutorial/tutorial/MD5_Strain_filled.xlsm))
   - Sample Designs ([Filled version](https://github.com/MyersResearchGroup/SynBioSuite/blob/test_tutorial/tutorial/MD5_SampleDesign_filled.xlsm))
   - Study Metadata ([Filled version](https://github.com/MyersResearchGroup/SynBioSuite/blob/test_tutorial/tutorial/MD5_Study_filled.xlsm))
+- PubMed ID 39317847
 
 > [!TIP]
 > Use the same SynBioHub instance and collection style that you used in the Resources and Build tutorials so you have access to the linked components.
