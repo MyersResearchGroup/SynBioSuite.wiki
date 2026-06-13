@@ -45,13 +45,15 @@ This circuit, also called sc2 subcircuit, is part of a larger multicellular gene
 
 ### Steady-state behavior of sc2 subcircuit
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image53.png" alt="sc2 truth table" width="449"></p>
+<table align="center"><tr>
+<td><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image55.png" alt="Communication from E. coli sc2 to receiver cells" width="456"></td>
+<td><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image14.png" alt="Inputs and DAPG/OC6 outputs truth table" width="472"></td>
+</tr></table>
 
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image71.png" alt="Steady-state behavior plot" width="382"></p>
-
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image55.png" alt="Steady-state behavior plot" width="456"></p>
-
-<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image14.png" alt="Steady-state behavior plot" width="472"></p>
+<table align="center"><tr>
+<td><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image71.png" alt="Fluorescent reporter output" width="382"></td>
+<td><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image53.png" alt="Inputs and YFP reporter truth table" width="449"></td>
+</tr></table>
 
 ### Genetic implementation of the sc2 subcircuit
 
@@ -117,12 +119,12 @@ To model the sc2 genetic circuit on SBOLCanvas, we will use the glyphs on the le
 
 First, we will build 6 transcriptional units (TUs).  To compose a TU, we need to click on each of the following glyphs consecutively:
 
-1. a DNA backbone: <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image42.png" alt="DNA backbone glyph" width="77">
-2. a promoter: <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image20.png" alt="Promoter glyph" width="60">
-3. a ribonuclease site (RS) (also called ribozyme insulator): <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image58.png" alt="Ribonuclease site (ribozyme insulator) glyph" width="54">
-4. a ribosome binding site (RBS) <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image9.png" alt="Ribosome binding site (RBS) glyph" width="68">
-5. a coding sequence (CDS): <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image32.png" alt="Coding sequence (CDS) glyph" width="80">
-6. a terminator: <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image24.png" alt="Terminator glyph" width="64">
+1. a DNA backbone: <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image42.png" alt="DNA backbone glyph" width="77" style="vertical-align:middle">
+2. a promoter: <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image20.png" alt="Promoter glyph" width="60" style="vertical-align:middle">
+3. a ribonuclease site (RS) (also called ribozyme insulator): <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image58.png" alt="Ribonuclease site (ribozyme insulator) glyph" width="54" style="vertical-align:middle">
+4. a ribosome binding site (RBS) <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image9.png" alt="Ribosome binding site (RBS) glyph" width="68" style="vertical-align:middle">
+5. a coding sequence (CDS): <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image32.png" alt="Coding sequence (CDS) glyph" width="80" style="vertical-align:middle">
+6. a terminator: <img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image24.png" alt="Terminator glyph" width="64" style="vertical-align:middle">
 
 Repeat the TU creation process for the first five transcriptional units. Each one should look like this:
 
@@ -271,6 +273,8 @@ Let's explain how to represent the above input combinations using events:
 We are interested in measuring the time evolution of circuit response to not only the levels of the input inducers (high vs low) but also the transitions between different inducer levels (e.g. high to low vs low to high). It is important to verify circuit logic when both IPTG/Ara simultaneously transition from high to low states at the end of the simulation. For that, we need to create two additional events to represent the withdrawal/washout of both IPTG and Ara. To do so, we need to create two events to set IPTG and Ara to 0 after a time delay of 16000 ms.
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/image62.png" alt="Events for simultaneous IPTG and Ara washout" width="660"></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/MyersResearchGroup/SynBioSuite/design-images/events-timeline.png" alt="Simulation timeline of induction and washout events" width="862"></p>
 
 Now, we have completed sc2 subcircuit modelling on SBOLCanvas with all the events necessary for running circuit simulation on SynBioSuite. Your circuit model should now look like this:
 
