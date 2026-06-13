@@ -96,17 +96,6 @@ On the `other` sheet, enter:
 
 Use `other` only when the DNA part does not fit promoter, RBS, CDS, or terminator. The `Role` field explains what kind of part it is.
 
-### Signal
-
-On the `signal` sheet, enter:
-
-- `Signal Name`: `OD600`
-- `Signal ID`: `od600`
-- `Signal Description`: `Optical density at 600 nm`
-- `Signal Color`: `black`
-
-`Signal Color` is a display feature. Use a six-digit hex color with a leading hash sign.
-
 ## 6. Experimental Resources
 
 On the `chassis` sheet, enter:
@@ -149,8 +138,8 @@ If those checks pass, the Resources workbook is ready for the next person to rev
 
 ## Downloads
 
-- [Download the DNA parts and sequences (Word)](PLACEHOLDER_WORD_URL) — open this file and copy the part names and sequences from it into the matching cells in Excel.
-- [Download the completed Resources workbook (Excel)](PLACEHOLDER_EXCEL_URL) — use this as a fallback if you cannot finish in time, get lost, or want to check your work against a correct version.
+- [Download the DNA parts and sequences (Word)](https://github.com/MyersResearchGroup/SynBioSuite/raw/refs/heads/Subcircuit-sc2-DNA-Parts/tutorial/Subcircuit%20sc2%20DNA%20Parts.docx) — open this file and copy the part names and sequences from it into the matching cells in Excel.
+- [Download the completed Resources workbook (Excel)](https://github.com/MyersResearchGroup/SynBioSuite/raw/refs/heads/Subcircuit-sc2-DNA-Parts/tutorial/Subcircuit%20sc2%20DNA%20Parts.xlsm) — use this as a fallback if you cannot finish in time, get lost, or want to check your work against a correct version.
 
 
 ***
@@ -163,21 +152,15 @@ If those checks pass, the Resources workbook is ready for the next person to rev
 
 ![resourcesdan1](https://github.com/MyersResearchGroup/SynBioSuite/blob/master/tutorial/resources_dan_1.png)
 
-4. Create a new Folder in your IWBDA folder or another folder of your choice. We will call this folder, Demo2026.
+4. Create a new Folder in your IWBDA folder or another folder of your choice. We will call this folder, IWBDADemo2026.
 
 ![resourcesdan2](https://github.com/MyersResearchGroup/SynBioSuite/blob/master/tutorial/resources_dan_2.png)
 
-5. Click on Add new SynBioHub Reference. 
-1. Enter `dev2.synbiohub.org` for the Registry Url, `api.synbiohub.org` for the Registry API.
-1. Also, click on Modify Registry Prefix and edit the Registry Prefix to be `synbiohub.org`. Ignore the warning for today.
-
-![resourcesdan3](https://github.com/MyersResearchGroup/SynBioSuite/blob/master/tutorial/resources_dan_3.png)
-
-8. Click on `dev2.synbiohub.org` and click on Login in the embedded window.
+5. Click on `synbiohub.org` and click on `Login` in the embedded window.
 
 ![resourcesdan4](https://github.com/MyersResearchGroup/SynBioSuite/blob/master/tutorial/resources_dan_4.png)
 
-9. Enter your credentials for the account you created earlier and then click login. If you haven't created an account, click on Register first, fill in the required fields, then login afterwards. 
+6. Enter your credentials for the account you created earlier and then click login. If you haven't created an account, click on Register first, fill in the required fields, then login afterwards. 
 1. Next, select Import Resources and select the Excel Sheet you created earlier. 
 1. After, we have to Select the repository we want to connect our Excel data to. For the repository, select `dev2.synbiohub.org`.
 1. Click on Verify Credentials then Login.
@@ -187,8 +170,8 @@ If those checks pass, the Resources workbook is ready for the next person to rev
 
 ![resourcesdan5](https://github.com/MyersResearchGroup/SynBioSuite/blob/master/tutorial/resources_dan_5.png)
 
-16. Once the collection is created, find it in your collection list and click confirm selection.
-1. Now, the files have been imported into SynBioHub. On the left, click on `dev2.synbiohub.org`.
+13. Once the collection is created, find it in your collection list and click confirm selection.
+1. Now, the files have been imported into SynBioHub. On the left, click on `synbiohub.org`.
 1. Navigate to the collection you created through `Submissions` and `resources`. 
 1. Congrats you have imported an SBOL Collection from Excel into SynBioHub! Take the rest of the time to explore SynBioHUb.
 
