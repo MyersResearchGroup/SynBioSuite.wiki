@@ -171,7 +171,7 @@ If those checks pass, the Resources workbook is ready for the next person to rev
 ![resourcesdan5](https://github.com/MyersResearchGroup/SynBioSuite/blob/master/tutorial/resources_dan_5.png)
 
 13. Once the collection is created, find it in your collection list and click confirm selection.
-1. Now, the files have been imported into SynBioHub. On the left, click on `dev2.synbiohub.org`.
+1. Now, the files have been imported into SynBioHub. On the left, click on `synbiohub.org`.
 1. Navigate to the collection you created through `Submissions` and `resources`. 
 1. Congrats you have imported an SBOL Collection from Excel into SynBioHub! Take the rest of the time to explore SynBioHUb.
 
